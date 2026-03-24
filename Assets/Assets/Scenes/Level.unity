@@ -498,7 +498,7 @@ MonoBehaviour:
     source: {fileID: 0}
   - name: Death
     clip: {fileID: 8300000, guid: b7b17de608d42d4459a34f1f17fd3b84, type: 3}
-    volume: 0.2
+    volume: 1
     loop: 0
     source: {fileID: 0}
 --- !u!4 &1056613095
